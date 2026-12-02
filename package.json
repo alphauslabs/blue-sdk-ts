@@ -1,6 +1,6 @@
 {
   "name": "@alphauspkgs/blue-sdk-ts",
-  "version": "1.0.61",
+  "version": "1.0.62",
   "scripts": {
     "build": "tsc"
   },
